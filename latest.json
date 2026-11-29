@@ -1,6 +1,12 @@
 {
-  "updated": "2026-11-29 20:32 KST",
-  "app": null,
+  "updated": "2026-11-29 20:48 KST",
+  "app": {
+    "code": 124,
+    "name": "1.124",
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261129-2048/ChartTunes.apk",
+    "sha256": "48404c61f428fa41201de4c9e5af446c9cd883cb46506f794aef2b0a8e511b88",
+    "notes": "으이구 핫키 맞춤 · 색 선택기 · 자동 업데이트"
+  },
   "ea": null,
   "vps": {
     "version": "5eac701d8a",
