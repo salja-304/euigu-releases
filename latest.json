@@ -1,29 +1,29 @@
 {
-  "updated": "2026-11-29 23:19 KST",
+  "updated": "2026-11-30 01:06 KST",
   "app": {
-    "code": 126,
-    "name": "1.126",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261129-2319/ChartTunes.apk",
-    "sha256": "079812e607615a94b2964646e3ecf4676f95a1ff2fa82658980aeba91d3cb341",
-    "notes": "종목 고르기 (금 · 나스닥 · BTC) · 공용 시세 방 자동 · 중계 계좌+심볼 방"
+    "code": 128,
+    "name": "1.128",
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261130-0106/ChartTunes.apk",
+    "sha256": "6348c524ad4d839746e93dbea1d2159ca80d32adca6655eaf3ff36b8a1f9a720",
+    "notes": "재배치 · 종목/봉 칩 · 큰 봉 · 설정 7탭 · 포지션 박스 · 중계 tfh"
   },
   "ea": null,
   "vps": {
-    "version": "fa526cfb8f",
+    "version": "a043885579",
     "files": [
       {
         "name": "bridge_relay.py",
-        "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261129-2319/bridge_relay.py",
-        "sha256": "6772aff4576b2a363292efc49fa22173e865bac585777201fd45ad8371003d10"
+        "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261130-0106/bridge_relay.py",
+        "sha256": "e650b418542e3b79f7e8df2c01190b89fef26d70754a9c46946aab9bdaf2bbdb"
       },
       {
         "name": "bridgefwd.py",
-        "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261129-2319/bridgefwd.py",
-        "sha256": "b70ce54886ddba4691ccedad8a0302f341c778c180382990ed36e449a21817c9"
+        "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261130-0106/bridgefwd.py",
+        "sha256": "a8cbf14ab847af7b6ed78f4735d261ee3da70179e915d426399e060a6c513bc9"
       },
       {
         "name": "fwdall.py",
-        "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261129-2319/fwdall.py",
+        "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261130-0106/fwdall.py",
         "sha256": "bef5eb9a88512dff35df10a567804dab60f55d49946ccbd5987b178e45dd2a1e"
       }
     ]
