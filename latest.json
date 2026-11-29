@@ -1,29 +1,29 @@
 {
-  "updated": "2026-11-29 22:51 KST",
+  "updated": "2026-11-29 23:19 KST",
   "app": {
-    "code": 124,
-    "name": "1.124",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261129-2048/ChartTunes.apk",
-    "sha256": "48404c61f428fa41201de4c9e5af446c9cd883cb46506f794aef2b0a8e511b88",
-    "notes": "으이구 핫키 맞춤 · 색 선택기 · 자동 업데이트"
+    "code": 126,
+    "name": "1.126",
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261129-2319/ChartTunes.apk",
+    "sha256": "079812e607615a94b2964646e3ecf4676f95a1ff2fa82658980aeba91d3cb341",
+    "notes": "종목 고르기 (금 · 나스닥 · BTC) · 공용 시세 방 자동 · 중계 계좌+심볼 방"
   },
   "ea": null,
   "vps": {
-    "version": "5eac701d8a",
+    "version": "fa526cfb8f",
     "files": [
       {
         "name": "bridge_relay.py",
-        "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261129-2032/bridge_relay.py",
-        "sha256": "a215175cedf75ba4d3d031bca99f691753350dee1419c39357501b575c272446"
+        "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261129-2319/bridge_relay.py",
+        "sha256": "6772aff4576b2a363292efc49fa22173e865bac585777201fd45ad8371003d10"
       },
       {
         "name": "bridgefwd.py",
-        "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261129-2032/bridgefwd.py",
+        "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261129-2319/bridgefwd.py",
         "sha256": "b70ce54886ddba4691ccedad8a0302f341c778c180382990ed36e449a21817c9"
       },
       {
         "name": "fwdall.py",
-        "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261129-2032/fwdall.py",
+        "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261129-2319/fwdall.py",
         "sha256": "bef5eb9a88512dff35df10a567804dab60f55d49946ccbd5987b178e45dd2a1e"
       }
     ]
