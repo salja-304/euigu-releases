@@ -1,11 +1,11 @@
 {
-  "updated": "2026-11-30 23:55 KST",
+  "updated": "2026-12-01 00:32 KST",
   "app": {
-    "code": 143,
-    "name": "1.143",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261130-2355/ChartTunes.apk",
-    "sha256": "a3cea8487033ebbfbb2aa4539476992df8dd2e09a94e02ddab24ef3d5ca81f51",
-    "notes": "VPS+데스크탑: 주문은 데스크탑 먼저, 끊기면 VPS"
+    "code": 144,
+    "name": "1.144",
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261201-0032/ChartTunes.apk",
+    "sha256": "c7b40891c002175dd9bada1d141c0fb91b1b36d6cf0064a96068cbc479be6fdc",
+    "notes": "주소 확인(비밀 가림)·연타·데스크탑에 없는 종목은 VPS로"
   },
   "ea": null,
   "vps": {
