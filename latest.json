@@ -1,11 +1,11 @@
 {
-  "updated": "2026-11-30 16:24 KST",
+  "updated": "2026-11-30 22:17 KST",
   "app": {
-    "code": 141,
-    "name": "1.141",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261130-1624/ChartTunes.apk",
-    "sha256": "3f42383d92a3c15d34014c9999339e874888799ef890ab39bea7ed39f02d647b",
-    "notes": "설정에 앱 업데이트 칸 · 모드 바꿔도 주소 유지"
+    "code": 142,
+    "name": "1.142",
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261130-2217/ChartTunes.apk",
+    "sha256": "25cbd7a6dcb440ea16d622adc8569ecbdddad64cea96d5dbd1aa5abd5b25b4ba",
+    "notes": "시세·상태만이어도 EA 설정·상태 보임 · 하드락 켬/끔 표시"
   },
   "ea": null,
   "vps": {
