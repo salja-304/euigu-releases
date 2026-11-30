@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-01 08:28 KST",
+  "updated": "2026-12-01 08:31 KST",
   "app": {
     "code": 145,
     "name": "1.145",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261201-0158/ChartTunes.apk",
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261201-0831/ChartTunes.apk",
     "sha256": "1747af8201de820f31461f3f83c8bb3fe22274951a777ec4f7eff5f0adfd5a36",
     "notes": "앱 글 전수 점검 (주문 받는 쪽 이름 · 으이구 상태 줄)"
   },
@@ -13,29 +13,29 @@
     "files": [
       {
         "name": "bridge_relay.py",
-        "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261130-0106/bridge_relay.py",
+        "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261201-0831/bridge_relay.py",
         "sha256": "e650b418542e3b79f7e8df2c01190b89fef26d70754a9c46946aab9bdaf2bbdb"
       },
       {
         "name": "bridgefwd.py",
-        "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261130-0106/bridgefwd.py",
+        "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261201-0831/bridgefwd.py",
         "sha256": "a8cbf14ab847af7b6ed78f4735d261ee3da70179e915d426399e060a6c513bc9"
       },
       {
         "name": "fwdall.py",
-        "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261130-0106/fwdall.py",
+        "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261201-0831/fwdall.py",
         "sha256": "bef5eb9a88512dff35df10a567804dab60f55d49946ccbd5987b178e45dd2a1e"
       }
     ]
   },
   "setup": {
     "version": "1.2.0",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261201-0828/EuiguSetup.exe",
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261201-0831/EuiguSetup.exe",
     "sha256": "5e24719477516f188e92d43b8764eb3fed7a23f3e0dee9ee56875830ba02d8c3"
   },
   "tick": {
     "version": "1.1.4",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261201-0828/EuiguTickServer.exe",
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261201-0831/EuiguTickServer.exe",
     "sha256": "c713f9b2918534cb04e269718a9c9111484b67bcaece77343eaad931042256b0"
   }
 }
