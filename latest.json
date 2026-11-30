@@ -1,11 +1,11 @@
 {
-  "updated": "2026-11-30 10:35 KST",
+  "updated": "2026-11-30 14:31 KST",
   "app": {
-    "code": 136,
-    "name": "1.136",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261130-1035/ChartTunes.apk",
-    "sha256": "d9055fe4d7db7b96373f3e63821d9e0315483ce3fb76d685a538d792971c798f",
-    "notes": "업데이트 띠 위로 · 허용하면 저절로 이어서 설치"
+    "code": 138,
+    "name": "1.138",
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261130-1431/ChartTunes.apk",
+    "sha256": "7c8386dee33589fee478e9813bca3d32505060afed463c397dbd14a4a4f15507",
+    "notes": "쓰는 방식 (시세만 · 데스크탑 · VPS+데스크탑) · 연결 경고창 · VPS→데스크탑 자동 · 빌드 표시"
   },
   "ea": null,
   "vps": {
