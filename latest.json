@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-01 00:32 KST",
+  "updated": "2026-12-01 01:58 KST",
   "app": {
-    "code": 144,
-    "name": "1.144",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261201-0032/ChartTunes.apk",
-    "sha256": "c7b40891c002175dd9bada1d141c0fb91b1b36d6cf0064a96068cbc479be6fdc",
-    "notes": "주소 확인(비밀 가림)·연타·데스크탑에 없는 종목은 VPS로"
+    "code": 145,
+    "name": "1.145",
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261201-0158/ChartTunes.apk",
+    "sha256": "1747af8201de820f31461f3f83c8bb3fe22274951a777ec4f7eff5f0adfd5a36",
+    "notes": "앱 글 전수 점검 (주문 받는 쪽 이름 · 으이구 상태 줄)"
   },
   "ea": null,
   "vps": {
