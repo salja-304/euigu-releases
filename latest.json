@@ -1,11 +1,11 @@
 {
-  "updated": "2026-11-30 16:02 KST",
+  "updated": "2026-11-30 16:24 KST",
   "app": {
-    "code": 140,
-    "name": "1.140",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261130-1602/ChartTunes.apk",
-    "sha256": "be5426379f8826e4511e83761dd8353e1a3b65f24e0a0255b7e633ed72fe3fbf",
-    "notes": "라이브 앱 주문 꺼짐 까닭 표시 · 빈 봉 메우기 · 틱 중계 띠 고침"
+    "code": 141,
+    "name": "1.141",
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261130-1624/ChartTunes.apk",
+    "sha256": "3f42383d92a3c15d34014c9999339e874888799ef890ab39bea7ed39f02d647b",
+    "notes": "설정에 앱 업데이트 칸 · 모드 바꿔도 주소 유지"
   },
   "ea": null,
   "vps": {
