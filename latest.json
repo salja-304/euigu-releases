@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01 18:53 KST",
+  "updated": "2026-12-01 19:04 KST",
   "app": {
     "code": 152,
     "name": "1.152",
@@ -9,27 +9,27 @@
   },
   "ea": null,
   "vps": {
-    "version": "ef2c163b54",
+    "version": "cf9430c200",
     "files": [
       {
         "name": "bridge_relay.py",
-        "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261201-1853/bridge_relay.py",
+        "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261201-1904/bridge_relay.py",
         "sha256": "b6ad41d26a406d86ad2c447520cbf23d83a5c195dfadff4d9dbc3adf178ce5f9"
       },
       {
         "name": "bridgefwd.py",
-        "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261201-1853/bridgefwd.py",
+        "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261201-1904/bridgefwd.py",
         "sha256": "86460a308fa3811a4fbd636a4015bdd7212f40388737f5df1e0e30a13276b007"
       },
       {
         "name": "fwdall.py",
-        "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261201-1853/fwdall.py",
-        "sha256": "86460a308fa3811a4fbd636a4015bdd7212f40388737f5df1e0e30a13276b007"
+        "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261201-1904/fwdall.py",
+        "sha256": "819f186a8ad6f18431472121ee8d3f9b7e7f7cd2ef547bd30a3b83aeea489f26"
       },
       {
-        "name": "EuiguRelay-1.0.2.exe",
-        "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261201-1853/EuiguRelay-1.0.2.exe",
-        "sha256": "3f107c9e5c40896edd93124f361c49a82e4f5c322997c5ad1222f38359447224"
+        "name": "EuiguRelay-1.0.3.exe",
+        "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261201-1904/EuiguRelay-1.0.3.exe",
+        "sha256": "f80a04b591c1c7bffca3406413da00638019fb92113a16b31a0f4bef6bb5b4bc"
       }
     ]
   },
