@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01 14:25 KST",
+  "updated": "2026-12-01 14:32 KST",
   "app": {
     "code": 148,
     "name": "1.148",
@@ -9,33 +9,38 @@
   },
   "ea": null,
   "vps": {
-    "version": "a043885579",
+    "version": "20b0b55890",
     "files": [
       {
         "name": "bridge_relay.py",
-        "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261201-1424/bridge_relay.py",
-        "sha256": "e650b418542e3b79f7e8df2c01190b89fef26d70754a9c46946aab9bdaf2bbdb"
+        "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261201-1432/bridge_relay.py",
+        "sha256": "686cfc98b9a76ea5c0a68ab8f61f26bfb1eeed4c09c5e1f3f92239cb4ed4cff2"
       },
       {
         "name": "bridgefwd.py",
-        "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261201-1424/bridgefwd.py",
-        "sha256": "a8cbf14ab847af7b6ed78f4735d261ee3da70179e915d426399e060a6c513bc9"
+        "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261201-1432/bridgefwd.py",
+        "sha256": "86460a308fa3811a4fbd636a4015bdd7212f40388737f5df1e0e30a13276b007"
       },
       {
         "name": "fwdall.py",
-        "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261201-1424/fwdall.py",
-        "sha256": "bef5eb9a88512dff35df10a567804dab60f55d49946ccbd5987b178e45dd2a1e"
+        "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261201-1432/fwdall.py",
+        "sha256": "86460a308fa3811a4fbd636a4015bdd7212f40388737f5df1e0e30a13276b007"
+      },
+      {
+        "name": "EuiguRelay-1.0.0.exe",
+        "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261201-1432/EuiguRelay-1.0.0.exe",
+        "sha256": "a5aa4476b368bf6a4b2142e4c9aafcdbcfdf7a6acb5ca375fb5ec7ca51908385"
       }
     ]
   },
   "setup": {
-    "version": "1.3.0",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261201-1424/EuiguSetup.exe",
-    "sha256": "0b5395b60dbd71120d5d8706eb329c21dba2e5c6fa1a73fc7ed22459338c1f88"
+    "version": "1.3.1",
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261201-1432/EuiguSetup.exe",
+    "sha256": "f24034fd418fd26e44f84a304f7a191d5d2655424de8cc371b331a3f8dbcb4de"
   },
   "tick": {
     "version": "1.1.5",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261201-1424/EuiguTickServer.exe",
-    "sha256": "d870725e63352ae9aa7d56d0c06dfd943754694f29b56a53bd058eefb3f8d836"
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261201-1432/EuiguTickServer.exe",
+    "sha256": "01544e26dea8e2e1be11d0dfef04bd501df9f2364e0fc605205175876fbf7e7c"
   }
 }
