@@ -3,7 +3,7 @@
   "app": {
     "code": 147,
     "name": "1.147",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261201-1314/ChartTunes.apk",
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261201-1323/ChartTunes.apk",
     "sha256": "17ea49b749368104e8ad9245f723609536e1ae6d80d5298cecda1e6c4cf15886",
     "notes": "연결 칸 글 바로잡음 (주소 없으면 「없음」)"
   },
@@ -13,17 +13,17 @@
     "files": [
       {
         "name": "bridge_relay.py",
-        "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261201-1314/bridge_relay.py",
+        "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261201-1323/bridge_relay.py",
         "sha256": "e650b418542e3b79f7e8df2c01190b89fef26d70754a9c46946aab9bdaf2bbdb"
       },
       {
         "name": "bridgefwd.py",
-        "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261201-1314/bridgefwd.py",
+        "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261201-1323/bridgefwd.py",
         "sha256": "a8cbf14ab847af7b6ed78f4735d261ee3da70179e915d426399e060a6c513bc9"
       },
       {
         "name": "fwdall.py",
-        "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261201-1314/fwdall.py",
+        "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261201-1323/fwdall.py",
         "sha256": "bef5eb9a88512dff35df10a567804dab60f55d49946ccbd5987b178e45dd2a1e"
       }
     ]
