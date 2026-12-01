@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-01 13:23 KST",
+  "updated": "2026-12-01 14:24 KST",
   "app": {
-    "code": 147,
-    "name": "1.147",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261201-1323/ChartTunes.apk",
-    "sha256": "17ea49b749368104e8ad9245f723609536e1ae6d80d5298cecda1e6c4cf15886",
-    "notes": "연결 칸 글 바로잡음 (주소 없으면 「없음」)"
+    "code": 148,
+    "name": "1.148",
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261201-1424/ChartTunes.apk",
+    "sha256": "2519acaed7024278adb3fc2c32457edf8f285e6d3e899669df13aa98ade1bd51",
+    "notes": "빠른 쪽 고르기 (VPS · 데스크탑 중 틱이 먼저 오는 쪽으로 시세 · 주문)"
   },
   "ea": null,
   "vps": {
