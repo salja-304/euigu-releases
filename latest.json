@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01 11:36 KST",
+  "updated": "2026-12-01 11:59 KST",
   "app": {
     "code": 146,
     "name": "1.146",
@@ -29,13 +29,13 @@
     ]
   },
   "setup": {
-    "version": "1.2.4",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261201-1136/EuiguSetup.exe",
-    "sha256": "eaf68c994335a77320167481e4e30988383479d8ad2ceb24abd8b2b89da42489"
+    "version": "1.2.5",
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261201-1159/EuiguSetup.exe",
+    "sha256": "386bf8f54265744d4fc1d569696111618037b2768b7c8c0c2281b18a63a3e8d9"
   },
   "tick": {
     "version": "1.1.5",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261201-1136/EuiguTickServer.exe",
-    "sha256": "685b76d1273a48945288cf3475865a8cdeba4f6c2a933725bbb94252b9a79535"
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261201-1159/EuiguTickServer.exe",
+    "sha256": "c2d7430e64320520b44419fa02de9a8b10504771849ef9e66159a43f41d491e0"
   }
 }
