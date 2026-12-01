@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-01 11:59 KST",
+  "updated": "2026-12-01 13:14 KST",
   "app": {
-    "code": 146,
-    "name": "1.146",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261201-1159/ChartTunes.apk",
-    "sha256": "f6ba895a15e845cf9c2b53a7784bc4ea465e99e28dd820b7b2cd8a63e0a42939",
-    "notes": "시세만 모드 — 브로커 고르기 (HFM · IC · Moneta)"
+    "code": 147,
+    "name": "1.147",
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261201-1314/ChartTunes.apk",
+    "sha256": "17ea49b749368104e8ad9245f723609536e1ae6d80d5298cecda1e6c4cf15886",
+    "notes": "연결 칸 글 바로잡음 (주소 없으면 「없음」)"
   },
   "ea": null,
   "vps": {
