@@ -1,11 +1,12 @@
 {
-  "updated": "2026-12-01 20:10 KST",
+  "updated": "2026-12-01 21:01 KST",
   "app": {
-    "code": 152,
-    "name": "1.152",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261201-2010/ChartTunes.apk",
-    "sha256": "39565a9e97ba134b68b326958e7b737b60b53430a5721185f4ff965e38a33706",
-    "notes": "앱 1.152 — 자유 봉 2~59분 · 화면 나누기 · 봉마감타이머 설정 타이머/세션 나눔"
+    "code": 153,
+    "name": "1.153",
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261201-2101/ChartTunes.apk",
+    "sha256": "8537c7c208c1b01f4830bee6ad549376a882736fba1aa1cd66b93ddc248e94aa",
+    "notes": "앱 1.153 — 하단 7줄 · 옛 EA 면 EA 먼저 · 위아래 끌기 · 칸 경계 · 화면 나누기",
+    "minEa": "63.0"
   },
   "ea": null,
   "vps": {
