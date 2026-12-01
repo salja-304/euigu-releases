@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-01 14:55 KST",
+  "updated": "2026-12-01 15:53 KST",
   "app": {
-    "code": 149,
-    "name": "1.149",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261201-1455/ChartTunes.apk",
-    "sha256": "862ea841457dcf5664cad8799e10264b57efdce2099bf4f8e98e55b60c1c0daa",
-    "notes": "지수이평 5·10·20·30·60 (설정 → 지표 → 지수이평)"
+    "code": 150,
+    "name": "1.150",
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261201-1553/ChartTunes.apk",
+    "sha256": "05060686e6db70d54bacf6129e7da1b8760108ea70317d181177f517274b68cc",
+    "notes": "앱 1.150 주문 가능 확인 · 설치 1.3.2 (EA 63.0 · 중계 1.0.1)"
   },
   "ea": null,
   "vps": {
@@ -34,13 +34,13 @@
     ]
   },
   "setup": {
-    "version": "1.3.1",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261201-1455/EuiguSetup.exe",
-    "sha256": "f24034fd418fd26e44f84a304f7a191d5d2655424de8cc371b331a3f8dbcb4de"
+    "version": "1.3.2",
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261201-1553/EuiguSetup.exe",
+    "sha256": "1b3f4669f6a51163c7057efeb59379185152daf08101855944e9b031eb12a19e"
   },
   "tick": {
     "version": "1.1.5",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261201-1455/EuiguTickServer.exe",
-    "sha256": "01544e26dea8e2e1be11d0dfef04bd501df9f2364e0fc605205175876fbf7e7c"
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261201-1553/EuiguTickServer.exe",
+    "sha256": "45eacc7eb41bdcc37a1a36d133a6ece6b7370d3cb71c4617a43027fb8e125d67"
   }
 }
