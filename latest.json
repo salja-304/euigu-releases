@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-02 01:11 KST",
+  "updated": "2026-12-02 01:44 KST",
   "app": {
-    "code": 153,
-    "name": "1.153",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261201-2101/ChartTunes.apk",
-    "sha256": "8537c7c208c1b01f4830bee6ad549376a882736fba1aa1cd66b93ddc248e94aa",
-    "notes": "앱 1.153 — 하단 7줄 · 옛 EA 면 EA 먼저 · 위아래 끌기 · 칸 경계 · 화면 나누기",
+    "code": 154,
+    "name": "1.154",
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261202-0144/ChartTunes.apk",
+    "sha256": "22d24038171b08090600dcfcba1d02edcd38e771488fd1b6c5ad883b14537ded",
+    "notes": "앱 1.154 — 쓰는 방식 네 가지 · 데모 계좌 · 겹침 고침",
     "minEa": "63.0"
   },
   "ea": null,
