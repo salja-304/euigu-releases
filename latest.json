@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-02 11:45 KST",
+  "updated": "2026-12-02 12:10 KST",
   "app": {
-    "code": 156,
-    "name": "1.156",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261202-1145/ChartTunes.apk",
-    "sha256": "70aead01dfe84fc7dada341beb8e6c3ca6697a9115e55146f044eec9eba3f4b4",
-    "notes": "앱 1.156 · 설치 1.3.9 · 중계 1.0.7 · EA 63.4 — 앱 설정 → 연결 [으이구 업데이트] 로 EA · 중계를 앱에서 바꿈 (포지션 있으면 안 바꿈) · 진입·청산 MT5 화살표 · 하단 7줄 색 따로 · 버그 리포트",
+    "code": 157,
+    "name": "1.157",
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261202-1210/ChartTunes.apk",
+    "sha256": "784b0692f8b873cda05858b418c75953bf4f460de5a7e35f1f531b4958a51ae5",
+    "notes": "앱 1.157 — Tailscale 연결되면 「돌아가기」 알림",
     "minEa": "63.0"
   },
   "ea": null,
