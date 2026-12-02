@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-02 15:04 KST",
+  "updated": "2026-12-02 15:27 KST",
   "app": {
-    "code": 159,
-    "name": "1.159",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261202-1504/ChartTunes.apk",
-    "sha256": "c049518a456fe9f786d5aae9b4e6118e7ba5d4320ae9b0edf4b1569288c5e7e4",
-    "notes": "앱 1.159 — 포지션 포 · 금액을 타이머 오른쪽 한 덩어리로",
+    "code": 160,
+    "name": "1.160",
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261202-1527/ChartTunes.apk",
+    "sha256": "1070a1bed40991d4fa465ea8a7fa406d7014eaa58129c302645a7945897dfbff",
+    "notes": "앱 1.160 — 손절 주황 · 익절 초록 (MT5 모바일) · 설정에서 바꿈",
     "minEa": "63.0"
   },
   "ea": null,
