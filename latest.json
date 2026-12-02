@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-03 01:41 KST",
+  "updated": "2026-12-03 08:50 KST",
   "app": {
-    "code": 163,
-    "name": "1.163",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261203-0141/ChartTunes.apk",
-    "sha256": "4fcd5696cab93b5e6f917f1ba2e83f3d056c544007a9bb9de9ce74e7d09276d8",
-    "notes": "앱 1.163 — 앱 · 으이구 업데이트 버튼 한 줄",
+    "code": 164,
+    "name": "1.164",
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261203-0850/ChartTunes.apk",
+    "sha256": "1ef109d903535ae4fe745bd19a37614f314e429a59396ad341440c279f881d5d",
+    "notes": "앱 1.164 — 차트 선 모양 고르기 (설정 → 색 → 선 항목 → 선 모양)",
     "minEa": "63.0"
   },
   "ea": null,
