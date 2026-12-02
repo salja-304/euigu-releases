@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-02 13:46 KST",
+  "updated": "2026-12-02 14:56 KST",
   "app": {
-    "code": 157,
-    "name": "1.157",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261202-1210/ChartTunes.apk",
-    "sha256": "784b0692f8b873cda05858b418c75953bf4f460de5a7e35f1f531b4958a51ae5",
-    "notes": "앱 1.157 — Tailscale 연결되면 「돌아가기」 알림",
+    "code": 158,
+    "name": "1.158",
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261202-1456/ChartTunes.apk",
+    "sha256": "a23eb2d4c2aee17343cf2bee063ca31db9357045b03e714d0c71cec492f6626d",
+    "notes": "앱 1.158 — 화면 나누기: 각 화면 봉 칩 (1분 ▾) 에서 그 화면 지표 따로 (일목 · s.j · 하단 7줄 ●★/선/네모 …)",
     "minEa": "63.0"
   },
   "ea": null,
