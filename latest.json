@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03 00:29 KST",
+  "updated": "2026-12-03 00:37 KST",
   "app": {
     "code": 163,
     "name": "1.163",
@@ -45,9 +45,9 @@
     "sha256": "a948a86f2755639844116bbe40a32b97e079efadcde96f667d49bbe3c8289372"
   },
   "eaapp": {
-    "version": "63.8",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/parts/EuiguHotkey.ex5",
-    "sha256": "0b6a4c2a1354f7e17b1fd5bdfa372e2cdd3dc0a40d2e49578acac7f8fd2262c7"
+    "version": "63.9",
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261203-0037/EuiguHotkey.ex5",
+    "sha256": "86a43a3266c005f58b85c0bcbd96f804d345df7f2a67f737bdb2a64d134a9f67"
   },
   "relay": {
     "version": "1.0.12",
