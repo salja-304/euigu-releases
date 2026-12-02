@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-02 14:56 KST",
+  "updated": "2026-12-02 15:04 KST",
   "app": {
-    "code": 158,
-    "name": "1.158",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261202-1456/ChartTunes.apk",
-    "sha256": "a23eb2d4c2aee17343cf2bee063ca31db9357045b03e714d0c71cec492f6626d",
-    "notes": "앱 1.158 — 화면 나누기: 각 화면 봉 칩 (1분 ▾) 에서 그 화면 지표 따로 (일목 · s.j · 하단 7줄 ●★/선/네모 …)",
+    "code": 159,
+    "name": "1.159",
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261202-1504/ChartTunes.apk",
+    "sha256": "c049518a456fe9f786d5aae9b4e6118e7ba5d4320ae9b0edf4b1569288c5e7e4",
+    "notes": "앱 1.159 — 포지션 포 · 금액을 타이머 오른쪽 한 덩어리로",
     "minEa": "63.0"
   },
   "ea": null,
