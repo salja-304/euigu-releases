@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-02 16:42 KST",
+  "updated": "2026-12-02 17:25 KST",
   "app": {
-    "code": 162,
-    "name": "1.162",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261202-1641/ChartTunes.apk",
-    "sha256": "414ca82eed529ef790cfbc931233b59723a795a19141699971280063e83d71a6",
-    "notes": "앱 1.162 — 추적 끌지 묻기는 포지션 확정 때만",
+    "code": 163,
+    "name": "1.163",
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261202-1725/ChartTunes.apk",
+    "sha256": "4fcd5696cab93b5e6f917f1ba2e83f3d056c544007a9bb9de9ce74e7d09276d8",
+    "notes": "앱 1.163 — 앱 · 으이구 업데이트 버튼 한 줄",
     "minEa": "63.0"
   },
   "ea": null,
