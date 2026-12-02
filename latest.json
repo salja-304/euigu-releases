@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-02 16:18 KST",
+  "updated": "2026-12-02 16:41 KST",
   "app": {
-    "code": 161,
-    "name": "1.161",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261202-1618/ChartTunes.apk",
-    "sha256": "6b85d8759c9546fdd52d7a211bd0287d01a7eabe54318defb251a22e277acd5e",
-    "notes": "앱 1.161 · 으이구 63.5 · 중계 1.0.8 · 설치 1.3.10 — 포지션 하나 손절·익절 끌기 · 추적/TP/SL −+ 넓게 · 앱 [으이구 업데이트] 로 바꿈",
+    "code": 162,
+    "name": "1.162",
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261202-1641/ChartTunes.apk",
+    "sha256": "414ca82eed529ef790cfbc931233b59723a795a19141699971280063e83d71a6",
+    "notes": "앱 1.162 — 추적 끌지 묻기는 포지션 확정 때만",
     "minEa": "63.0"
   },
   "ea": null,
