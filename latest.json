@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-03 15:12 KST",
+  "updated": "2026-12-03 16:16 KST",
   "app": {
-    "code": 184,
-    "name": "1.184",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261203-1511/ChartTunes.apk",
-    "sha256": "4bbf5222009580e454c12fab803fda8fe873498c1cfdcb022a43df4ce2e666ab",
-    "notes": "앱 1.184 — 차트를 맨 위부터 그림 (카메라 구멍만 피함)",
+    "code": 185,
+    "name": "1.185",
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261203-1616/ChartTunes.apk",
+    "sha256": "6cd16486ca63444df0ae98aaf95b5fc156a92ba90595ad8a10bc5228046a1383",
+    "notes": "앱 1.185 — 매매판 숨김은 매매판 ✕ · 다시 열기는 아래 띠 [매매판] · 겉화면 시계 겹침 고침",
     "minEa": "63.0"
   },
   "ea": null,
