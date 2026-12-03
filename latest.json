@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-03 11:35 KST",
+  "updated": "2026-12-03 11:56 KST",
   "app": {
-    "code": 171,
-    "name": "1.171",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261203-1135/ChartTunes.apk",
-    "sha256": "257983a510975bf354ff26912fa4f0ca8e0283b299d36396763660615d2094db",
-    "notes": "앱 1.172 — 카메라 구멍 피하기 다시 (폴드7)",
+    "code": 172,
+    "name": "1.172",
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261203-1156/ChartTunes.apk",
+    "sha256": "d5df59d0bbb534232e68d7458861ff2162e43a3baf545c1eb5dfa98173c84a4c",
+    "notes": "앱 1.173 — 뒤로 가도 연결 유지 (설정 → 연결, 기본 10분) · 업데이트 판 표시 고침",
     "minEa": "63.0"
   },
   "ea": null,
