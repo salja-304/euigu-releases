@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-03 14:28 KST",
+  "updated": "2026-12-03 14:36 KST",
   "app": {
-    "code": 181,
-    "name": "1.181",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261203-1428/ChartTunes.apk",
-    "sha256": "47d6a339fe0f938c44b09cd2a59dde8ab61ee43d4e0b6b00ddf9799fb10a88c1",
-    "notes": "앱 1.181 — 폴드7 편 화면: 오늘 포를 카메라 구멍 오른쪽에 작게",
+    "code": 182,
+    "name": "1.182",
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261203-1436/ChartTunes.apk",
+    "sha256": "99849b2b13bb52b7d04d60b8146ed3dd2443c79bba9f98f33485b4a1fb1de6a6",
+    "notes": "앱 1.182 — Tailscale 꺼졌을 때 공용 시세에 못 붙던 것 고침 · 폴드7 오늘 포 구멍 오른쪽",
     "minEa": "63.0"
   },
   "ea": null,
