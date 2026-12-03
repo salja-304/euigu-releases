@@ -1,36 +1,36 @@
 {
-  "updated": "2026-12-03 19:45 KST",
+  "updated": "2026-12-03 22:06 KST",
   "app": {
-    "code": 186,
-    "name": "1.186",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261203-1945/ChartTunes.apk",
-    "sha256": "6d3619358c849ee08348c4c3cab986b0b832cf4e3a3f3db8265e9163d99f91cb",
-    "notes": "앱 1.186 — 박스: 그리기 전 색 · [▦] 3단계 · 시간봉 색 + M5 글자 · 박스 판 정돈",
+    "code": 187,
+    "name": "1.187",
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261203-2206/ChartTunes.apk",
+    "sha256": "9f690226b1cce68ab5d99b4c44a66001b73f078304dca4bb618b7cff248c397e",
+    "notes": "앱 1.187 · 중계 1.0.18 — 종목 바꾸면 그 종목 차트로 (3일 넘게 멈춘 차트는 안 씀) · 박스 H1 글자 화면 안에",
     "minEa": "63.0"
   },
   "ea": null,
   "vps": {
-    "version": "a3efb8af74",
+    "version": "78e59d57c5",
     "files": [
       {
         "name": "bridge_relay.py",
-        "url": "https://github.com/salja-304/euigu-releases/releases/download/parts/bridge_relay.py",
+        "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261203-2206/bridge_relay.py",
         "sha256": "949035a87ca23544ee02a83c757de62a5c7bba90d49b867c26fd8c76c99731d8"
       },
       {
         "name": "bridgefwd.py",
-        "url": "https://github.com/salja-304/euigu-releases/releases/download/parts/bridgefwd.py",
+        "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261203-2206/bridgefwd.py",
         "sha256": "86460a308fa3811a4fbd636a4015bdd7212f40388737f5df1e0e30a13276b007"
       },
       {
         "name": "fwdall.py",
-        "url": "https://github.com/salja-304/euigu-releases/releases/download/parts/fwdall.py",
+        "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261203-2206/fwdall.py",
         "sha256": "1c716a25f1d2da621a744f2d0e87143ad4d97dcf992d88328de371068ea434ae"
       },
       {
-        "name": "EuiguRelay-1.0.17.exe",
-        "url": "https://github.com/salja-304/euigu-releases/releases/download/parts/EuiguRelay-1.0.17.exe",
-        "sha256": "863ee94b8c985455896be8e8f450c14a1326d40f740cd95cf9aa2a62be4830bf"
+        "name": "EuiguRelay-1.0.18.exe",
+        "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261203-2206/EuiguRelay-1.0.18.exe",
+        "sha256": "7b2f6abc1e19e5d389670cf9fc6a9a004bf45001f5c13b6364d92e84cf054243"
       }
     ]
   },
@@ -50,9 +50,9 @@
     "sha256": "46568f01da2a327f1931fc9ad02adb274d909859687b25d18ebb33309f2dc13b"
   },
   "relay": {
-    "version": "1.0.17",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/parts/EuiguRelay-1.0.17.exe",
-    "sha256": "863ee94b8c985455896be8e8f450c14a1326d40f740cd95cf9aa2a62be4830bf",
-    "name": "EuiguRelay-1.0.17.exe"
+    "version": "1.0.18",
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261203-2206/EuiguRelay-1.0.18.exe",
+    "sha256": "7b2f6abc1e19e5d389670cf9fc6a9a004bf45001f5c13b6364d92e84cf054243",
+    "name": "EuiguRelay-1.0.18.exe"
   }
 }
