@@ -36,7 +36,7 @@
   },
   "setup": {
     "version": "1.3.13",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261203-0850/EuiguSetup.exe",
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261203-0917/EuiguSetup.exe",
     "sha256": "91bc2d36a260cff211114aaa6626fc6ceb920ec70369631cb55135d38d1b5f65"
   },
   "tick": {
