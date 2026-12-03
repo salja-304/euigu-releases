@@ -41,12 +41,12 @@
   },
   "tick": {
     "version": "1.1.7",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261203-1121/EuiguTickServer.exe",
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/parts/EuiguTickServer.exe",
     "sha256": "95031cd73a32159c29a0d63525c12def8b24a56c0a6d6db5f08387d82bf38f58"
   },
   "eaapp": {
     "version": "64.2",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261203-1121/EuiguHotkey.ex5",
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/parts/EuiguHotkey.ex5",
     "sha256": "2629538130ffbbf1f9c2fcb722373ae416298ff69c6c518139dfe30f8c8a669a"
   },
   "relay": {
