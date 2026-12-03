@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-03 14:11 KST",
+  "updated": "2026-12-03 14:13 KST",
   "app": {
-    "code": 179,
-    "name": "1.179",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261203-1411/ChartTunes.apk",
-    "sha256": "3455f2a40266fffed5e92d24b97af65097e6eb95e0d6f46bc25a8ca1f8fb2a13",
-    "notes": "앱 1.179 — 설정 → 화면 「카메라 구멍 자리 정하기」 (폴드7 편 화면은 폰이 구멍을 안 알려줌)",
+    "code": 180,
+    "name": "1.180",
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261203-1413/ChartTunes.apk",
+    "sha256": "2818a53694e8dcc8804a8f93a6d0c2374b170aaee411a66445c325b329936617",
+    "notes": "앱 1.180 — 폴드7 편 화면 카메라 구멍을 삼성 공식 좌표로 피함 (폴드8 · 울트라 포함)",
     "minEa": "63.0"
   },
   "ea": null,
