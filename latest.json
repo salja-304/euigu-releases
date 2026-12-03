@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-03 09:41 KST",
+  "updated": "2026-12-03 09:52 KST",
   "app": {
-    "code": 166,
-    "name": "1.166",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261203-0940/ChartTunes.apk",
-    "sha256": "9f00c71c6105da3cc48c2f688c87e97dae484ed8c4965be28f64016a08e6694e",
-    "notes": "앱 1.166 — 자 도구 분할 아래 칸 · 진입 히스토리 화면마다 · 업데이트 버튼은 새 판 있을 때만",
+    "code": 167,
+    "name": "1.167",
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261203-0952/ChartTunes.apk",
+    "sha256": "8d1c92992c89386de4067fc55176139a70cacf047616c80bc367edb41c3fdbc0",
+    "notes": "앱 1.167 — 진입 · 청산 화살표 가운데 비움 (봉 꼬리 보임) · 업데이트 순서 안내",
     "minEa": "63.0"
   },
   "ea": null,
