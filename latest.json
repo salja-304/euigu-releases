@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-03 08:50 KST",
+  "updated": "2026-12-03 09:17 KST",
   "app": {
-    "code": 164,
-    "name": "1.164",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261203-0850/ChartTunes.apk",
-    "sha256": "1ef109d903535ae4fe745bd19a37614f314e429a59396ad341440c279f881d5d",
-    "notes": "앱 1.164 — 차트 선 모양 고르기 (설정 → 색 → 선 항목 → 선 모양)",
+    "code": 165,
+    "name": "1.165",
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261203-0917/ChartTunes.apk",
+    "sha256": "87418ab8e005fb0172e51b0049ada9d9305ddadcd820988e07624c12feafeab3",
+    "notes": "앱 1.165 — 손절 · 익절 선을 눌러도 포지션 선택 · 선 어디를 잡아도 끌기",
     "minEa": "63.0"
   },
   "ea": null,
