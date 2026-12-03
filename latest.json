@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-03 14:36 KST",
+  "updated": "2026-12-03 14:50 KST",
   "app": {
-    "code": 182,
-    "name": "1.182",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261203-1436/ChartTunes.apk",
-    "sha256": "99849b2b13bb52b7d04d60b8146ed3dd2443c79bba9f98f33485b4a1fb1de6a6",
-    "notes": "앱 1.182 — Tailscale 꺼졌을 때 공용 시세에 못 붙던 것 고침 · 폴드7 오늘 포 구멍 오른쪽",
+    "code": 183,
+    "name": "1.183",
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261203-1450/ChartTunes.apk",
+    "sha256": "dd9798d105e787b3656a317ba807deb3b84b8cd036954433c59c83ecc36d713e",
+    "notes": "앱 1.183 — 겉화면 첫 줄을 맨 위로 (구멍만큼 안 내림) · 폴드7 [포지션] 버튼 · 오늘 포가 구멍을 비킴",
     "minEa": "63.0"
   },
   "ea": null,
