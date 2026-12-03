@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-03 22:07 KST",
+  "updated": "2026-12-03 22:15 KST",
   "app": {
-    "code": 187,
-    "name": "1.187",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261203-2206/ChartTunes.apk",
-    "sha256": "9f690226b1cce68ab5d99b4c44a66001b73f078304dca4bb618b7cff248c397e",
-    "notes": "앱 1.187 · 중계 1.0.18 — 종목 바꾸면 그 종목 차트로 (3일 넘게 멈춘 차트는 안 씀) · 박스 H1 글자 화면 안에",
+    "code": 188,
+    "name": "1.188",
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261203-2215/ChartTunes.apk",
+    "sha256": "1bfd1320091833ad65b9b6c8d416b2c9aa8f90cd32d0e78267c91784cbbf85ea",
+    "notes": "앱 1.188 — 처음 켤 때 라이선스 키 (으이구 키) · 앱은 키 하나에 폰 1대 · 공용 시세 서버 1.1.8",
     "minEa": "63.0"
   },
   "ea": null,
@@ -36,13 +36,13 @@
   },
   "setup": {
     "version": "1.3.14",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261203-2206/EuiguSetup.exe",
-    "sha256": "4aab0ffee80240b4e3d51c2e427cd5b9326a7b13efb58ebc0239d78f5315bcc9"
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261203-2215/EuiguSetup.exe",
+    "sha256": "363104d2359a4bcc2ebab46823c146eee8a49d577d48e59939374f41900b3fd5"
   },
   "tick": {
-    "version": "1.1.7",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/parts/EuiguTickServer.exe",
-    "sha256": "95031cd73a32159c29a0d63525c12def8b24a56c0a6d6db5f08387d82bf38f58"
+    "version": "1.1.8",
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261203-2215/EuiguTickServer.exe",
+    "sha256": "bb64e5dfffa8f470ec0c1caf77c9c23c94b3b2f58d59e7e2d8c70d913a7e07a6"
   },
   "eaapp": {
     "version": "64.3",
