@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-03 12:51 KST",
+  "updated": "2026-12-03 14:11 KST",
   "app": {
-    "code": 178,
-    "name": "1.178",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261203-1251/ChartTunes.apk",
-    "sha256": "4d62fd0ec2379dabf63e92ed1d1861b9980cc68883c90b19e726249cc1e0abaf",
-    "notes": "앱 1.178 — 버그 리포트에 폰의 카메라 구멍 정의 (폴드7 구멍 피하기 준비) · 연결 유지 진단",
+    "code": 179,
+    "name": "1.179",
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261203-1411/ChartTunes.apk",
+    "sha256": "3455f2a40266fffed5e92d24b97af65097e6eb95e0d6f46bc25a8ca1f8fb2a13",
+    "notes": "앱 1.179 — 설정 → 화면 「카메라 구멍 자리 정하기」 (폴드7 편 화면은 폰이 구멍을 안 알려줌)",
     "minEa": "63.0"
   },
   "ea": null,
