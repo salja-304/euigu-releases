@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-03 12:17 KST",
+  "updated": "2026-12-03 12:24 KST",
   "app": {
-    "code": 175,
-    "name": "1.175",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261203-1216/ChartTunes.apk",
-    "sha256": "ee2416cb29b06935e7e1a260d4427a742338752e877a42781cffbe5300062a7c",
-    "notes": "앱 1.175 — 데스크탑 모드에서 판 줄이 「VPS」 로 나오던 것 고침 · [업데이트 확인] · 뒤로 가도 연결 유지",
+    "code": 176,
+    "name": "1.176",
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261203-1224/ChartTunes.apk",
+    "sha256": "69333b56655ecf2efca0f716f7bc533fa8f876853b9a2d290921e2e5c4f18331",
+    "notes": "앱 1.176 — 공용 시세가 내 차트와 심볼이 다르면 (예: HFM Pro XAUUSDr) 안 섞음",
     "minEa": "63.0"
   },
   "ea": null,
