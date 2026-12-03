@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-03 12:42 KST",
+  "updated": "2026-12-03 12:51 KST",
   "app": {
-    "code": 177,
-    "name": "1.177",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261203-1242/ChartTunes.apk",
-    "sha256": "60e11b35e78e56cc32fc90498a06ea5e87b6f9f9915a9242062b245cf8ba8df2",
-    "notes": "앱 1.177 · 중계 1.0.17 — 옛 EA 는 업데이트 때 「옛 판 · 설치 프로그램으로」 라고 알림 · 연결 유지 진단",
+    "code": 178,
+    "name": "1.178",
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261203-1251/ChartTunes.apk",
+    "sha256": "4d62fd0ec2379dabf63e92ed1d1861b9980cc68883c90b19e726249cc1e0abaf",
+    "notes": "앱 1.178 — 버그 리포트에 폰의 카메라 구멍 정의 (폴드7 구멍 피하기 준비) · 연결 유지 진단",
     "minEa": "63.0"
   },
   "ea": null,
