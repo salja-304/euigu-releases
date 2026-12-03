@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-03 11:21 KST",
+  "updated": "2026-12-03 11:30 KST",
   "app": {
-    "code": 170,
-    "name": "1.170",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261203-1121/ChartTunes.apk",
-    "sha256": "3b55e41b43204183d44a63cac3268ffc9288ec0343d4b07ad01a54aa00be29e1",
-    "notes": "앱 1.170 · EA 64.2 — 포 / 금액 표시를 폰에서 바꾸기 · 포지션 · 박스 · 선 글자가 그 모드를 따름",
+    "code": 171,
+    "name": "1.171",
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261203-1130/ChartTunes.apk",
+    "sha256": "2a660c2d5cbe1db0ac3a510851be98d58e298808aeaa8268117812c7c462e520",
+    "notes": "앱 1.171 — 화면 나누기 끄기를 누른 화면 쪽이 닫힘",
     "minEa": "63.0"
   },
   "ea": null,
