@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-03 09:52 KST",
+  "updated": "2026-12-03 10:37 KST",
   "app": {
-    "code": 167,
-    "name": "1.167",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261203-0952/ChartTunes.apk",
-    "sha256": "8d1c92992c89386de4067fc55176139a70cacf047616c80bc367edb41c3fdbc0",
-    "notes": "앱 1.167 — 진입 · 청산 화살표 가운데 비움 (봉 꼬리 보임) · 업데이트 순서 안내",
+    "code": 168,
+    "name": "1.168",
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261203-1037/ChartTunes.apk",
+    "sha256": "56cca4c20bef4f28912f2a206a435ca2e1efb48d71a84c5f8faa2ec9ad95ffa9",
+    "notes": "앱 1.168 — 화면마다 히스토리 칩 · 시계 가운데 · 오늘 포 오른쪽 (카메라 구멍 피함) · 매매판 위 손익 · EA·중계 판 표시 · 손절/익절 편집 MT5 모바일처럼",
     "minEa": "63.0"
   },
   "ea": null,
