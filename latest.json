@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-03 09:35 KST",
+  "updated": "2026-12-03 09:40 KST",
   "app": {
-    "code": 165,
-    "name": "1.165",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261203-0935/ChartTunes.apk",
-    "sha256": "87418ab8e005fb0172e51b0049ada9d9305ddadcd820988e07624c12feafeab3",
-    "notes": "앱 1.165 — 손절 · 익절 선을 눌러도 포지션 선택 · 선 어디를 잡아도 끌기",
+    "code": 166,
+    "name": "1.166",
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261203-0940/ChartTunes.apk",
+    "sha256": "9f00c71c6105da3cc48c2f688c87e97dae484ed8c4965be28f64016a08e6694e",
+    "notes": "앱 1.166 — 자 도구 분할 아래 칸 · 진입 히스토리 화면마다 · 업데이트 버튼은 새 판 있을 때만",
     "minEa": "63.0"
   },
   "ea": null,
