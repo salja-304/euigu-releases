@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-03 16:17 KST",
+  "updated": "2026-12-03 19:45 KST",
   "app": {
-    "code": 185,
-    "name": "1.185",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261203-1616/ChartTunes.apk",
-    "sha256": "6cd16486ca63444df0ae98aaf95b5fc156a92ba90595ad8a10bc5228046a1383",
-    "notes": "앱 1.185 — 매매판 숨김은 매매판 ✕ · 다시 열기는 아래 띠 [매매판] · 겉화면 시계 겹침 고침",
+    "code": 186,
+    "name": "1.186",
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261203-1945/ChartTunes.apk",
+    "sha256": "6d3619358c849ee08348c4c3cab986b0b832cf4e3a3f3db8265e9163d99f91cb",
+    "notes": "앱 1.186 — 박스: 그리기 전 색 · [▦] 3단계 · 시간봉 색 + M5 글자 · 박스 판 정돈",
     "minEa": "63.0"
   },
   "ea": null,
