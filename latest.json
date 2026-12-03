@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-03 11:30 KST",
+  "updated": "2026-12-03 11:35 KST",
   "app": {
     "code": 171,
     "name": "1.171",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261203-1130/ChartTunes.apk",
-    "sha256": "2a660c2d5cbe1db0ac3a510851be98d58e298808aeaa8268117812c7c462e520",
-    "notes": "앱 1.171 — 화면 나누기 끄기를 누른 화면 쪽이 닫힘",
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261203-1135/ChartTunes.apk",
+    "sha256": "257983a510975bf354ff26912fa4f0ca8e0283b299d36396763660615d2094db",
+    "notes": "앱 1.172 — 카메라 구멍 피하기 다시 (폴드7)",
     "minEa": "63.0"
   },
   "ea": null,
