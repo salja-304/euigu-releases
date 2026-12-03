@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-03 11:56 KST",
+  "updated": "2026-12-03 11:57 KST",
   "app": {
-    "code": 172,
-    "name": "1.172",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261203-1156/ChartTunes.apk",
-    "sha256": "d5df59d0bbb534232e68d7458861ff2162e43a3baf545c1eb5dfa98173c84a4c",
+    "code": 173,
+    "name": "1.173",
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261203-1157/ChartTunes.apk",
+    "sha256": "a095f20c02a9040f3aa458b675fc3bd223b978969dee4eb56eb53175a503955f",
     "notes": "앱 1.173 — 뒤로 가도 연결 유지 (설정 → 연결, 기본 10분) · 업데이트 판 표시 고침",
     "minEa": "63.0"
   },
