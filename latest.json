@@ -3,7 +3,7 @@
   "app": {
     "code": 165,
     "name": "1.165",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261203-0917/ChartTunes.apk",
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261203-0935/ChartTunes.apk",
     "sha256": "87418ab8e005fb0172e51b0049ada9d9305ddadcd820988e07624c12feafeab3",
     "notes": "앱 1.165 — 손절 · 익절 선을 눌러도 포지션 선택 · 선 어디를 잡아도 끌기",
     "minEa": "63.0"
@@ -41,7 +41,7 @@
   },
   "tick": {
     "version": "1.1.7",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261203-0935/EuiguTickServer.exe",
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/parts/EuiguTickServer.exe",
     "sha256": "050ce05e4dd9930cec99cb57696a3dc0071105180699f832769c8d68119e65dc"
   },
   "eaapp": {
