@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-03 11:57 KST",
+  "updated": "2026-12-03 12:02 KST",
   "app": {
-    "code": 173,
-    "name": "1.173",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261203-1157/ChartTunes.apk",
-    "sha256": "a095f20c02a9040f3aa458b675fc3bd223b978969dee4eb56eb53175a503955f",
-    "notes": "앱 1.173 — 뒤로 가도 연결 유지 (설정 → 연결, 기본 10분) · 업데이트 판 표시 고침",
+    "code": 174,
+    "name": "1.174",
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261203-1202/ChartTunes.apk",
+    "sha256": "8af6e59a3254b66e61af02deb32b4a85dbf7ab9ef8732647c02ae9852a0459db",
+    "notes": "앱 1.174 — [업데이트 확인] 버튼 (앱 · EA · 중계) · 뒤로 가도 연결 유지 (설정 → 연결, 기본 10분)",
     "minEa": "63.0"
   },
   "ea": null,
