@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-04 10:36 KST",
+  "updated": "2026-12-04 10:59 KST",
   "app": {
-    "code": 188,
-    "name": "1.188",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261204-1036/ChartTunes.apk",
-    "sha256": "1bfd1320091833ad65b9b6c8d416b2c9aa8f90cd32d0e78267c91784cbbf85ea",
-    "notes": "앱 1.188 — 처음 켤 때 라이선스 키 (으이구 키) · 앱은 키 하나에 폰 1대 · 공용 시세 서버 1.1.8",
+    "code": 189,
+    "name": "1.189",
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261204-1059/ChartTunes.apk",
+    "sha256": "03598e669e7122862ee3ee5c75d15d7154ee42217f3c2060884bb1516a8633af",
+    "notes": "앱 1.189 — HFM Pro 계좌 (XAUUSDr) 공용 시세 · 차트만 화면에 HFM Pro",
     "minEa": "63.0"
   },
   "ea": null,
