@@ -15,22 +15,22 @@
     "files": [
       {
         "name": "bridge_relay.py",
-        "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261205-0034/bridge_relay.py",
+        "url": "https://github.com/salja-304/euigu-releases/releases/download/parts/bridge_relay.py",
         "sha256": "2fdacb4e296a6c2481081887d039f54d79feb853a041928e2387842f8ff7e81a"
       },
       {
         "name": "bridgefwd.py",
-        "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261205-0034/bridgefwd.py",
+        "url": "https://github.com/salja-304/euigu-releases/releases/download/parts/bridgefwd.py",
         "sha256": "86460a308fa3811a4fbd636a4015bdd7212f40388737f5df1e0e30a13276b007"
       },
       {
         "name": "fwdall.py",
-        "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261205-0034/fwdall.py",
+        "url": "https://github.com/salja-304/euigu-releases/releases/download/parts/fwdall.py",
         "sha256": "1c716a25f1d2da621a744f2d0e87143ad4d97dcf992d88328de371068ea434ae"
       },
       {
         "name": "EuiguRelay-1.0.20.exe",
-        "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261205-0034/EuiguRelay-1.0.20.exe",
+        "url": "https://github.com/salja-304/euigu-releases/releases/download/parts/EuiguRelay-1.0.20.exe",
         "sha256": "a0955c8bb845af7a13b802248dbcd7ea993b7d8b831fb7868f94ecd904db394e"
       }
     ]
@@ -42,17 +42,17 @@
   },
   "tick": {
     "version": "1.1.8",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261205-0034/EuiguTickServer.exe",
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/parts/EuiguTickServer.exe",
     "sha256": "22c8f79b06c76a350b5732acfff72469298a7aab59446be2f3b77872953ea8b5"
   },
   "eaapp": {
     "version": "64.4",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261205-0034/EuiguHotkey.ex5",
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/parts/EuiguHotkey.ex5",
     "sha256": "c938f780cbe1db36370e2a75ac0a6db43ed3a73e616db84f89a4f5e3cd234e28"
   },
   "relay": {
     "version": "1.0.20",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261205-0034/EuiguRelay-1.0.20.exe",
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/parts/EuiguRelay-1.0.20.exe",
     "sha256": "a0955c8bb845af7a13b802248dbcd7ea993b7d8b831fb7868f94ecd904db394e",
     "name": "EuiguRelay-1.0.20.exe"
   }
