@@ -1,58 +1,59 @@
 {
-  "updated": "2026-12-04 11:00 KST",
+  "updated": "2026-12-05 00:34 KST",
   "app": {
-    "code": 189,
-    "name": "1.189",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261204-1059/ChartTunes.apk",
-    "sha256": "03598e669e7122862ee3ee5c75d15d7154ee42217f3c2060884bb1516a8633af",
-    "notes": "앱 1.189 — HFM Pro 계좌 (XAUUSDr) 공용 시세 · 차트만 화면에 HFM Pro",
-    "minEa": "63.0"
+    "code": 190,
+    "name": "1.190",
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261205-0034/ChartTunes.apk",
+    "sha256": "e0732495db8e66895f9c2133181223595656c1b1c54f769eb6a5f06c8f7bbb47",
+    "notes": "성능 개선",
+    "minEa": "63.0",
+    "notesX": "NyOGhK/afXrcifMGwjthGL5C2lmK4OD1wDbzTxqb0qsdk7dQkw1lgepSdM563TjDUISwabpf/2cnkoM32aBbG39fNDjy6Y9sw6/+i4QxN3hIf1VpHiVbhPNQRdxMoXXDEUykTecxYB50631tGIr/HNdq9Kb5sFaAym1vt4+zGm+qosroJQtKQctV5DfIZj29lJxzr7SitRtex0ytnjTz4cUfFvwDC7q9lp2T2GrCHeGv5lFEFyWD7NY995C7NvZUYhCHbMBJcsUMAIQFh9XKwIneQ4Utbm+3Fxb128anO4U+xgzkwqiU+HUQNQ9O7v7BCRcLorM1Y4nG67qRIxha3BRsaJmSOfw8nmKxEfh0cYr8fD4D25lhg4d6jFM4HDI7JDE1LueJkpPJNC+Ftdq998KQdCI4vivQuwjUqu71EmU3rcaAV+IoThjP2BD7/vkCy0kTkmlbGRZYmNVrD8I3uv1hKGgZBdat7QL6xoVFP44jVkOoX1a/QVuAq9zvGGuwNjmRNTPbp7V3KCOWG/CBr2DjzDTna+MVgOA8GKRYAqR7G44IU0314ThJwGJcdn5iYnQYLkCQ2aqC7rtkDTFqHNSFxy57mvoltKInb3921pX0F8dr3H5Lyqa3uIB2I39ztgTclWMjBoAad+EPXCCF2bUeY/esmVzS9w/vuFbRZeKPHsgdiX1ubdrROgroG/Sz2x4Xx73Nsu8/6vLksKZgOlxfVdHaGY+tI5cBlMR3cWOv2p21M6Fw2m4mUsd0MbsUJaPR1doTDJFDHcEOrKg2Ao5TgnDr6OCCHCyw4Oxk7pMw1JDp+xuSbz9kLtVONVvrHOVrVILYJ1BT3gv68SRYZOYkDgMt8+pt4cWCzvIXOq/6obOXccwmViAJngWxZT94leUKJHhpTPlWJVTIian3FlKxCRDUb4q4w6l0pJTs7sGPDkg33Uea4n69WiyP8Xoj4thnBb8Ryzy59CYl/pNW8Lj6HYcaFkAdBM/wH1nYczsh3GR7FA1SXgKJX+JOTLFzzQOdjROohwI7qBcx1xTVIAJK3RyUTL9wWEz+I3ZN2WFrAFusqcLnnmcvS9V/V8id5fCTxZZEmgEtn+ZCX0KXOkWYqc6qHNO0sexscycifCvotgcj8jCmaT3UjC1LmEaA7OH3nxOfgBFTOemJ7X0wWVfeoi1jjpg0y+YxAWhsiFxeei9L3IwYRFWR948MX23bCjo1zUoXMJGUJymsqJhR/DIezXHr+TvEt2GZJmn9Zw=="
   },
   "ea": null,
   "vps": {
-    "version": "52d2fe9b52",
+    "version": "6588dc9c88",
     "files": [
       {
         "name": "bridge_relay.py",
-        "url": "https://github.com/salja-304/euigu-releases/releases/download/parts/bridge_relay.py",
+        "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261205-0034/bridge_relay.py",
         "sha256": "2fdacb4e296a6c2481081887d039f54d79feb853a041928e2387842f8ff7e81a"
       },
       {
         "name": "bridgefwd.py",
-        "url": "https://github.com/salja-304/euigu-releases/releases/download/parts/bridgefwd.py",
+        "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261205-0034/bridgefwd.py",
         "sha256": "86460a308fa3811a4fbd636a4015bdd7212f40388737f5df1e0e30a13276b007"
       },
       {
         "name": "fwdall.py",
-        "url": "https://github.com/salja-304/euigu-releases/releases/download/parts/fwdall.py",
+        "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261205-0034/fwdall.py",
         "sha256": "1c716a25f1d2da621a744f2d0e87143ad4d97dcf992d88328de371068ea434ae"
       },
       {
-        "name": "EuiguRelay-1.0.19.exe",
-        "url": "https://github.com/salja-304/euigu-releases/releases/download/parts/EuiguRelay-1.0.19.exe",
-        "sha256": "951c7a11452ce56a8d7f4083ed3974bc698ce7d7602626e50be504db41e3d929"
+        "name": "EuiguRelay-1.0.20.exe",
+        "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261205-0034/EuiguRelay-1.0.20.exe",
+        "sha256": "a0955c8bb845af7a13b802248dbcd7ea993b7d8b831fb7868f94ecd904db394e"
       }
     ]
   },
   "setup": {
-    "version": "1.3.15",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261204-1059/EuiguSetup.exe",
-    "sha256": "40a9ed5450a8a897acb3dbcf7c9f7e4a9ba7e4e03ad78897ca4805f2b331ced5"
+    "version": "1.3.16",
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261205-0034/EuiguSetup.exe",
+    "sha256": "bb1d549ca2f02b169a34358230931e6b15d4e07278cb78a43c7fe5550ca4e521"
   },
   "tick": {
     "version": "1.1.8",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/parts/EuiguTickServer.exe",
-    "sha256": "e6f5bfea84adc8a586a34686ed81abde8f922bfdacbe59cc38037cb55024c263"
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261205-0034/EuiguTickServer.exe",
+    "sha256": "22c8f79b06c76a350b5732acfff72469298a7aab59446be2f3b77872953ea8b5"
   },
   "eaapp": {
-    "version": "64.3",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/parts/EuiguHotkey.ex5",
-    "sha256": "46568f01da2a327f1931fc9ad02adb274d909859687b25d18ebb33309f2dc13b"
+    "version": "64.4",
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261205-0034/EuiguHotkey.ex5",
+    "sha256": "c938f780cbe1db36370e2a75ac0a6db43ed3a73e616db84f89a4f5e3cd234e28"
   },
   "relay": {
-    "version": "1.0.19",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/parts/EuiguRelay-1.0.19.exe",
-    "sha256": "951c7a11452ce56a8d7f4083ed3974bc698ce7d7602626e50be504db41e3d929",
-    "name": "EuiguRelay-1.0.19.exe"
+    "version": "1.0.20",
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261205-0034/EuiguRelay-1.0.20.exe",
+    "sha256": "a0955c8bb845af7a13b802248dbcd7ea993b7d8b831fb7868f94ecd904db394e",
+    "name": "EuiguRelay-1.0.20.exe"
   }
 }
