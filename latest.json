@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04 10:59 KST",
+  "updated": "2026-12-04 11:00 KST",
   "app": {
     "code": 189,
     "name": "1.189",
@@ -36,7 +36,7 @@
   },
   "setup": {
     "version": "1.3.15",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261204-1036/EuiguSetup.exe",
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261204-1059/EuiguSetup.exe",
     "sha256": "40a9ed5450a8a897acb3dbcf7c9f7e4a9ba7e4e03ad78897ca4805f2b331ced5"
   },
   "tick": {
