@@ -1,13 +1,14 @@
 {
-  "updated": "2026-12-05 13:13 KST",
+  "updated": "2026-12-05 20:13 KST",
   "app": {
-    "code": 191,
-    "name": "1.191",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261205-1312/ChartTunes.apk",
-    "sha256": "9e2c0cdc45fbcc8357a9fc7af716f7fc837d2097d9888301ee6d59744fff3a98",
+    "code": 193,
+    "name": "1.193",
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261205-2013/ChartTunes.apk",
+    "sha256": "94683169c6bf2d3a88b3d4c1361226f3d19a97ee668cc3f4dee6caf2048c3b8c",
     "notes": "성능 개선",
-    "minEa": "63.0",
-    "notesX": "rOFD1koNA1iwJ3D+QZZ9HJEwkbj5FOIV37wF14V93Yi/5AJj1ORRvgpXOGOkjRidJZ4Qx4FnMgKY7gTI46xb/imYgr2f6pFRmL1DA1p8TPNrNRIQ4L+QM+IFZwciTk3DIF+bdun1DejQlUER6fRLguezBgPM2r9r4JV0h8GmiixzBb2tNAxns+PiH0T7qkq1W+xaaaONjeDe5ZXt/Crz/E2I74k43Zbl0HyHQ88pizpdZ5J5vKhaWvJ6GgnbetrAIIn2jM8OaM5anbxlkypwID0uDrbJsGWSfTrBja8yDTDgiRqcRuGdnpFJ/VMvl8n65RIWYcqu2ZiONajbCm0BQWVINf+J9p1rf1tZEBYodP62SQpUcmZn+KKOjvQqkbK8Oqdz7t9i7itWOk8FAAk4SSnyVugyG+U/zj7F9xgLvAXP8/5HuQcbT543Tjb548hjJAHbDpNG/5Wqq4+aqldz7IjCh4kjWm/LAH0vTRP7N0GuCeT9I0kmLh8LjBDpFVuxN4NyBrGCsSAKiJvJK5NQkG/LDwSn4/0/WobNkUMZQljiWLt/KSgidWBcZ2DhdTXobiz92vkdo/PRjVbPOXEzfs0woW5hO6RTuPd/vSU+C7u+2nhsnznRgZe8rYxUKBxtrg=="
+    "notesX": "LMvzAztDZEhFJFRWW8afMTlxX/ddIzB76gvZJyEuTe1Zw4ifW9AkR9dXSt8M3EDglLJ9yict1XhkNxqvhLppUBZhrkFvZLJBgExQIunPLtko6JveAI4yAavzSLyhBlC3FOJFP17Dih2CbhoyPaX9l3hMlF37kBsen8ToQHljJv6CW4g8M5LthGT+tQPeBetrUaqytcq8Am1gY9H5vX93XYzMtD83F20gOVHKP/wfwhb99NsnE0nqnlYpHA7gEW3PFVZpUC3aTKqxiuyh/3lgZQwznR/mfUyK12r5OQaYDVMRBflzTHjV1cq52qd2cOGSSSPlnrK4Y/ZBO9gbWwzLCcPBKSmalekoWpbmtAs8SmBPfrLoX2JMmi5x1a02UY1KB47xZA3m9OuAWcxUtheS/sgPGlFaoAIqTRln0YU933fF80E2eFtz7NIryoHxRsInEjKl0mG7xBzL126oU9QRvKw4Co5sVwryj/m6N6a+ns4q/OxF2mCwpAwvFjYVoG37d3aDbYWByzh7AtNIEJSeVnmLdnir/pAJymJqwgzOgJo139RbFLrhxG+kEinVjVFIqq0VbGT6xNx2o6FHHnBn3mdOn8T/ErAYVM22TyXH5AhtVUX5diUikgw7yF/PbE6WoSF6im79vKJG+eqpdq9mdp6gO9Ew40OzP0lTCLgXn4E3fehBApfws9n9/1NWkT/0IWdhMqeQkYChsyD6fnx/b0LGjNfc+fNkEDtAGnIJE9/FtZzd2AeImdddkQUgtqN6+pseBcc8ugnl8PSKKVZc5QO1W7YTlqbkfZ0qeO2ujb8LxNztXXhL/gma35Njjzhn5tTSdTutTlmjmkWLy04An7OQ4Ug=",
+    "minEa": "64.6",
+    "minRelay": "1.0.20"
   },
   "ea": null,
   "vps": {
@@ -36,19 +37,19 @@
     ]
   },
   "setup": {
-    "version": "1.3.17",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261205-1312/EuiguSetup.exe",
-    "sha256": "6a62cb2123039064bc540e157ee9e54441c6fc56a37ce2625ef5b3b5f4e3a2e1"
+    "version": "1.3.18",
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261205-2013/EuiguSetup.exe",
+    "sha256": "7f087e38708ce1dc50c869dde2b552c578f8a0cb7ed6867df2b520784682bc10"
   },
   "tick": {
     "version": "1.1.10",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/parts/EuiguTickServer.exe",
-    "sha256": "57420a73b729ca642e5ee05551e9c5205c9b5221daa67f4982595878eb68c190"
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261205-2013/EuiguTickServer.exe",
+    "sha256": "cd83db1af64fdffa3e49d64f89736f90ead823a612265fbe10f163b792691bf5"
   },
   "eaapp": {
-    "version": "64.5",
-    "url": "https://github.com/salja-304/euigu-releases/releases/download/parts/EuiguHotkey.ex5",
-    "sha256": "6d3674b6bb7605f162a2bb74ab1b7e6af549b412d0b32a57b2781245b382c94d"
+    "version": "64.6",
+    "url": "https://github.com/salja-304/euigu-releases/releases/download/r20261205-2013/EuiguHotkey.ex5",
+    "sha256": "818b470142dbb43ed6fb59eb8db876268420e925b8260d115eaf0e2fe4d4d06f"
   },
   "relay": {
     "version": "1.0.20",
